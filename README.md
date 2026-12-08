@@ -11,6 +11,9 @@ The viral football challenges from TikTok and Instagram, made playable.
 
 `Next.js 16` · `React 19` · `Tailwind v4` · `TypeScript` · installable PWA · works offline
 
+[![MIT License](https://img.shields.io/badge/license-MIT-39ff88.svg)](LICENSE)
+[![PRs welcome: add your game](https://img.shields.io/badge/PRs-add%20your%20game-ffc940.svg)](CONTRIBUTING.md)
+
 </div>
 
 <p align="center">
@@ -25,7 +28,7 @@ The viral football challenges from TikTok and Instagram, made playable.
 
 ## What it is
 
-A private, mobile-first web app built for a group of friends. Every game is quick, looks like a retro football game, and ends on a share card made for the group chat.
+An open-source, mobile-first web app that started as a game night for a group of friends. Every game is quick, looks like a retro football game, and ends on a share card made for the group chat. Seen a challenge that isn't here? [Add it](#add-your-own-game).
 
 - **No accounts, no backend, no leaderboards.** Everything runs and saves on your phone.
 - **A daily challenge.** The same puzzle for everyone each day, so you can compare.
@@ -144,6 +147,32 @@ Made for [Vercel](https://vercel.com):
 2. Add `API_FOOTBALL_KEY` under **Settings → Environment Variables**.
 3. Deploy.
 
-## Credits
+## Add your own game
 
-Player data from Wikidata and Wikipedia (CC BY-SA), ratings and portraits from EA SPORTS FC, live data from API-Football. Meme clips belong to their creators. This is a private, non-commercial project for friends, not affiliated with any club, league or company named in it.
+Ball Knowledge is open source, and new games are the best contribution. A game is two files:
+
+1. **The rules** in `src/modes/your-game.ts`: pure, seeded functions.
+2. **The screen** in `src/games/your-game.tsx`: a component that calls `onFinish(result)` once.
+
+Then register it in the catalogue and registry, and add a seeded test. The shared app handles the rest: intro, daily mode, result screen, share card, stats, sounds. [CONTRIBUTING.md](CONTRIBUTING.md) walks through it with code you can copy.
+
+## Data and media
+
+The [MIT License](LICENSE) covers the **code**. Some data and media in this repository come from others and keep their own terms:
+
+| What                                          | Where                       | Terms                                                                    |
+| --------------------------------------------- | --------------------------- | ------------------------------------------------------------------------ |
+| Player facts (careers, nationalities, awards) | `public/data/`              | Wikidata (CC0) and Wikipedia (CC BY-SA)                                  |
+| Player face crops                             | `public/players/`           | Wikimedia Commons, each file under its own licence                       |
+| Ratings, attributes and portrait links        | `public/data/`              | EA SPORTS FC; not ours to license                                        |
+| Managers, stadiums, live data                 | `public/data/`, `/api/live` | API-Football; their terms apply                                          |
+| Meme sound clips                              | `public/audio/memes/`       | Belong to their creators; included for fun, not licensed by this project |
+| Background video                              | streamed from a CDN         | Belongs to its creator                                                   |
+
+If you reuse this project, keep that in mind: swap in your own sounds and data, or check each source's terms.
+
+## Licence
+
+[MIT](LICENSE) © 2026 NivedKris and Ball Knowledge contributors.
+
+Not affiliated with any club, league, player or company named in it.
