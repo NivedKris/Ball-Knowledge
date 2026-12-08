@@ -1,0 +1,1244 @@
+{
+ "messi": {
+  "title": "Lionel_Messi",
+  "description": "Argentine footballer (born 1987)",
+  "photo": true,
+  "clubGoals": 822,
+  "clubApps": 1011,
+  "caps": 208,
+  "intlGoals": 126
+ },
+ "cronaldo": {
+  "title": "Cristiano_Ronaldo",
+  "description": "Portuguese footballer (born 1985)",
+  "photo": true,
+  "clubGoals": 842,
+  "clubApps": 1115,
+  "caps": 234,
+  "intlGoals": 146
+ },
+ "cruyff": {
+  "title": "Johan_Cruyff",
+  "description": "Dutch footballer and manager (1947–2016)",
+  "photo": true,
+  "clubGoals": 400,
+  "clubApps": 713,
+  "caps": 48,
+  "intlGoals": 33
+ },
+ "platini": {
+  "title": "Michel_Platini",
+  "description": "French football administrator and player (born 1955)",
+  "photo": true,
+  "clubGoals": 313,
+  "clubApps": 582,
+  "caps": 72,
+  "intlGoals": 41
+ },
+ "vanbasten": {
+  "title": "Marco_van_Basten",
+  "description": "Dutch football player and manager (born 1964)",
+  "photo": true,
+  "clubGoals": 283,
+  "clubApps": 379,
+  "caps": 58,
+  "intlGoals": 24
+ },
+ "distefano": {
+  "title": "Alfredo_Di_Stéfano",
+  "description": "Argentine footballer (1926–2014)",
+  "photo": true,
+  "clubGoals": 480,
+  "clubApps": 669,
+  "caps": 41,
+  "intlGoals": 29
+ },
+ "beckenbauer": {
+  "title": "Franz_Beckenbauer",
+  "description": "German footballer (1945–2024)",
+  "photo": true,
+  "clubGoals": 98,
+  "clubApps": 754,
+  "caps": 103,
+  "intlGoals": 14
+ },
+ "keegan": {
+  "title": "Kevin_Keegan",
+  "description": "English football player and manager (1951–2026)",
+  "photo": true,
+  "clubGoals": 254,
+  "clubApps": 744,
+  "caps": 63,
+  "intlGoals": 21
+ },
+ "rummenigge": {
+  "title": "Karl-Heinz_Rummenigge",
+  "description": "German football executive and former player (born 1955)",
+  "photo": true,
+  "clubGoals": 293,
+  "clubApps": 593,
+  "caps": 95,
+  "intlGoals": 45
+ },
+ "r9": {
+  "title": "Ronaldo_(Brazilian_footballer)",
+  "description": "Brazilian footballer (born 1976)",
+  "photo": true,
+  "clubGoals": 352,
+  "clubApps": 518,
+  "caps": 98,
+  "intlGoals": 62
+ },
+ "matthews": {
+  "title": "Stanley_Matthews",
+  "description": "English footballer (1915–2000)",
+  "photo": true,
+  "clubGoals": 80,
+  "clubApps": 803,
+  "caps": 54,
+  "intlGoals": 11
+ },
+ "kopa": {
+  "title": "Raymond_Kopa",
+  "description": "French footballer (1931–2017)",
+  "photo": true,
+  "clubGoals": 147,
+  "clubApps": 643,
+  "caps": 45,
+  "intlGoals": 18
+ },
+ "suarezlm": {
+  "title": "Luis_Suárez_(Spanish_footballer)",
+  "description": "Spanish footballer (1935–2023)",
+  "photo": true,
+  "clubGoals": null,
+  "clubApps": null,
+  "caps": 32,
+  "intlGoals": 14
+ },
+ "sivori": {
+  "title": "Omar_Sívori",
+  "description": "Argentine-Italian footballer (1935–2005)",
+  "photo": true,
+  "clubGoals": 208,
+  "clubApps": 380,
+  "caps": 28,
+  "intlGoals": 17
+ },
+ "masopust": {
+  "title": "Josef_Masopust",
+  "description": "Czech footballer and manager (1931–2015)",
+  "photo": true,
+  "clubGoals": 99,
+  "clubApps": 483,
+  "caps": 63,
+  "intlGoals": 10
+ },
+ "yashin": {
+  "title": "Lev_Yashin",
+  "description": "Soviet footballer (1929–1990)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 358,
+  "caps": 74,
+  "intlGoals": 0
+ },
+ "law": {
+  "title": "Denis_Law",
+  "description": "Scottish footballer (1940–2025)",
+  "photo": true,
+  "clubGoals": 303,
+  "clubApps": 602,
+  "caps": 55,
+  "intlGoals": 30
+ },
+ "eusebio": {
+  "title": "Eusébio",
+  "description": "Portuguese footballer (1942–2014)",
+  "photo": true,
+  "clubGoals": 582,
+  "clubApps": 577,
+  "caps": 64,
+  "intlGoals": 41
+ },
+ "bcharlton": {
+  "title": "Bobby_Charlton",
+  "description": "English footballer (1937–2023)",
+  "photo": true,
+  "clubGoals": 263,
+  "clubApps": 812,
+  "caps": 106,
+  "intlGoals": 49
+ },
+ "albert": {
+  "title": "Flórián_Albert",
+  "description": "Hungarian footballer",
+  "photo": true,
+  "clubGoals": 294,
+  "clubApps": 409,
+  "caps": 75,
+  "intlGoals": 31
+ },
+ "best": {
+  "title": "George_Best",
+  "description": "Northern Irish footballer (1946–2005)",
+  "photo": true,
+  "clubGoals": 251,
+  "clubApps": 705,
+  "caps": 37,
+  "intlGoals": 9
+ },
+ "rivera": {
+  "title": "Gianni_Rivera",
+  "description": "Italian footballer and politician (born 1943)",
+  "photo": true,
+  "clubGoals": 170,
+  "clubApps": 684,
+  "caps": 60,
+  "intlGoals": 14
+ },
+ "gmuller": {
+  "title": "Gerd_Müller",
+  "description": "German footballer (1945–2021)",
+  "photo": true,
+  "clubGoals": 656,
+  "clubApps": 718,
+  "caps": 62,
+  "intlGoals": 68
+ },
+ "blokhin": {
+  "title": "Oleh_Blokhin",
+  "description": "Ukrainian footballer and manager",
+  "photo": true,
+  "clubGoals": 283,
+  "clubApps": 652,
+  "caps": 112,
+  "intlGoals": 42
+ },
+ "simonsen": {
+  "title": "Allan_Simonsen",
+  "description": "Danish footballer and manager (born 1952)",
+  "photo": true,
+  "clubGoals": 323,
+  "clubApps": 683,
+  "caps": 55,
+  "intlGoals": 20
+ },
+ "rossi": {
+  "title": "Paolo_Rossi",
+  "description": "Italian footballer (1956–2020)",
+  "photo": true,
+  "clubGoals": 134,
+  "clubApps": 341,
+  "caps": 48,
+  "intlGoals": 20
+ },
+ "belanov": {
+  "title": "Ihor_Belanov",
+  "description": "Ukrainian footballer (born 1960)",
+  "photo": true,
+  "clubGoals": 132,
+  "clubApps": 461,
+  "caps": 0,
+  "intlGoals": 0
+ },
+ "gullit": {
+  "title": "Ruud_Gullit",
+  "description": "Dutch association football player and manager",
+  "photo": true,
+  "clubGoals": 219,
+  "clubApps": 575,
+  "caps": 66,
+  "intlGoals": 17
+ },
+ "matthaus": {
+  "title": "Lothar_Matthäus",
+  "description": "German footballer (born 1961)",
+  "photo": true,
+  "clubGoals": 204,
+  "clubApps": 782,
+  "caps": 150,
+  "intlGoals": 23
+ },
+ "papin": {
+  "title": "Jean-Pierre_Papin",
+  "description": "French football manager (born 1963)",
+  "photo": true,
+  "clubGoals": 356,
+  "clubApps": 679,
+  "caps": 54,
+  "intlGoals": 30
+ },
+ "baggio": {
+  "title": "Roberto_Baggio",
+  "description": "Italian former footballer (born 1967)",
+  "photo": true,
+  "clubGoals": 291,
+  "clubApps": 643,
+  "caps": 56,
+  "intlGoals": 27
+ },
+ "stoichkov": {
+  "title": "Hristo_Stoichkov",
+  "description": "Bulgarian footballer (born 1966)",
+  "photo": true,
+  "clubGoals": 298,
+  "clubApps": 617,
+  "caps": 83,
+  "intlGoals": 37
+ },
+ "weah": {
+  "title": "George_Weah",
+  "description": "President of Liberia from 2018 to 2024",
+  "photo": true,
+  "clubGoals": 193,
+  "clubApps": 478,
+  "caps": 75,
+  "intlGoals": 18
+ },
+ "sammer": {
+  "title": "Matthias_Sammer",
+  "description": "German association football player and manager",
+  "photo": true,
+  "clubGoals": 104,
+  "clubApps": 382,
+  "caps": 74,
+  "intlGoals": 14
+ },
+ "zidane": {
+  "title": "Zinedine_Zidane",
+  "description": "French football player and manager (born 1972)",
+  "photo": true,
+  "clubGoals": 125,
+  "clubApps": 695,
+  "caps": 108,
+  "intlGoals": 31
+ },
+ "rivaldo": {
+  "title": "Rivaldo",
+  "description": "Brazilian footballer (born 1972)",
+  "photo": true,
+  "clubGoals": 384,
+  "clubApps": 813,
+  "caps": 74,
+  "intlGoals": 35
+ },
+ "figo": {
+  "title": "Luís_Figo",
+  "description": "Portuguese footballer (born 1972)",
+  "photo": true,
+  "clubGoals": 137,
+  "clubApps": 792,
+  "caps": 127,
+  "intlGoals": 32
+ },
+ "owen": {
+  "title": "Michael_Owen",
+  "description": "English footballer (born 1979)",
+  "photo": true,
+  "clubGoals": 222,
+  "clubApps": 482,
+  "caps": 89,
+  "intlGoals": 40
+ },
+ "nedved": {
+  "title": "Pavel_Nedvěd",
+  "description": "Czech footballer (born 1972)",
+  "photo": true,
+  "clubGoals": 147,
+  "clubApps": 669,
+  "caps": 91,
+  "intlGoals": 18
+ },
+ "shevchenko": {
+  "title": "Andriy_Shevchenko",
+  "description": "Ukrainian footballer and manager (born 1976))",
+  "photo": true,
+  "clubGoals": 343,
+  "clubApps": 705,
+  "caps": 111,
+  "intlGoals": 48
+ },
+ "ronaldinho": {
+  "title": "Ronaldinho",
+  "description": "Brazilian footballer (born 1980)",
+  "photo": true,
+  "clubGoals": 266,
+  "clubApps": 700,
+  "caps": 97,
+  "intlGoals": 33
+ },
+ "cannavaro": {
+  "title": "Fabio_Cannavaro",
+  "description": "Italian footballer (born 1973)",
+  "photo": true,
+  "clubGoals": 19,
+  "clubApps": 695,
+  "caps": 136,
+  "intlGoals": 2
+ },
+ "kaka": {
+  "title": "Kaká",
+  "description": "Brazilian footballer (born 1982)",
+  "photo": true,
+  "clubGoals": 208,
+  "clubApps": 654,
+  "caps": 92,
+  "intlGoals": 29
+ },
+ "modric": {
+  "title": "Luka_Modrić",
+  "description": "Croatian footballer (born 1985)",
+  "photo": true,
+  "clubGoals": 106,
+  "clubApps": 982,
+  "caps": 208,
+  "intlGoals": 30
+ },
+ "benzema": {
+  "title": "Karim_Benzema",
+  "description": "French footballer (born 1987)",
+  "photo": true,
+  "clubGoals": 502,
+  "clubApps": 919,
+  "caps": 97,
+  "intlGoals": 37
+ },
+ "rodri": {
+  "title": "Rodri_(footballer,_born_1996)",
+  "description": "Spanish footballer (born 1996)",
+  "photo": true,
+  "clubGoals": 36,
+  "clubApps": 487,
+  "caps": 74,
+  "intlGoals": 5
+ },
+ "dembele": {
+  "title": "Ousmane_Dembélé",
+  "description": "French footballer (born 1997)",
+  "photo": true,
+  "clubGoals": 143,
+  "clubApps": 435,
+  "caps": 71,
+  "intlGoals": 13
+ },
+ "kane": {
+  "title": "Harry_Kane",
+  "description": "English footballer (born 1993)",
+  "photo": true,
+  "clubGoals": 452,
+  "clubApps": 663,
+  "caps": 127,
+  "intlGoals": 93
+ },
+ "henry": {
+  "title": "Thierry_Henry",
+  "description": "French footballer (born 1977)",
+  "photo": true,
+  "clubGoals": 366,
+  "clubApps": 813,
+  "caps": 123,
+  "intlGoals": 51
+ },
+ "xavi": {
+  "title": "Xavi_(footballer,_born_1980)",
+  "description": "Spanish footballer and manager (born 1980)",
+  "photo": true,
+  "clubGoals": 113,
+  "clubApps": 945,
+  "caps": 133,
+  "intlGoals": 13
+ },
+ "iniesta": {
+  "title": "Andrés_Iniesta",
+  "description": "Spanish footballer (born 1984)",
+  "photo": true,
+  "clubGoals": 93,
+  "clubApps": 885,
+  "caps": 131,
+  "intlGoals": 13
+ },
+ "maldini": {
+  "title": "Paolo_Maldini",
+  "description": "Italian association football player (born 1968)",
+  "photo": true,
+  "clubGoals": 33,
+  "clubApps": 902,
+  "caps": 126,
+  "intlGoals": 7
+ },
+ "buffon": {
+  "title": "Gianluigi_Buffon",
+  "description": "Italian footballer (born 1978)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 975,
+  "caps": 176,
+  "intlGoals": 0
+ },
+ "lewandowski": {
+  "title": "Robert_Lewandowski",
+  "description": "Polish footballer (born 1988)",
+  "photo": true,
+  "clubGoals": 673,
+  "clubApps": 965,
+  "caps": 172,
+  "intlGoals": 92
+ },
+ "neymar": {
+  "title": "Neymar",
+  "description": "Brazilian footballer (born 1992)",
+  "photo": true,
+  "clubGoals": 383,
+  "clubApps": 650,
+  "caps": 130,
+  "intlGoals": 80
+ },
+ "salah": {
+  "title": "Mohamed_Salah",
+  "description": "Egyptian footballer (born 1992)",
+  "photo": true,
+  "clubGoals": 347,
+  "clubApps": 714,
+  "caps": 124,
+  "intlGoals": 70
+ },
+ "mbappe": {
+  "title": "Kylian_Mbappé",
+  "description": "French footballer (born 1998)",
+  "photo": true,
+  "clubGoals": 393,
+  "clubApps": 504,
+  "caps": 108,
+  "intlGoals": 67
+ },
+ "haaland": {
+  "title": "Erling_Haaland",
+  "description": "Norwegian footballer (born 2000)",
+  "photo": true,
+  "clubGoals": 334,
+  "clubApps": 421,
+  "caps": 61,
+  "intlGoals": 68
+ },
+ "pirlo": {
+  "title": "Andrea_Pirlo",
+  "description": "Italian football player and manager (born 1979)",
+  "photo": true,
+  "clubGoals": 73,
+  "clubApps": 756,
+  "caps": 116,
+  "intlGoals": 13
+ },
+ "gerrard": {
+  "title": "Steven_Gerrard",
+  "description": "English football manager (born 1980)",
+  "photo": true,
+  "clubGoals": 190,
+  "clubApps": 749,
+  "caps": 114,
+  "intlGoals": 21
+ },
+ "lampard": {
+  "title": "Frank_Lampard",
+  "description": "English football player and manager (born 1978)",
+  "photo": true,
+  "clubGoals": 274,
+  "clubApps": 915,
+  "caps": 106,
+  "intlGoals": 29
+ },
+ "raul": {
+  "title": "Raúl_(footballer)",
+  "description": "Spanish footballer (born 1977)",
+  "photo": true,
+  "clubGoals": 404,
+  "clubApps": 942,
+  "caps": 102,
+  "intlGoals": 44
+ },
+ "rooney": {
+  "title": "Wayne_Rooney",
+  "description": "English football player and manager (born 1985)",
+  "photo": true,
+  "clubGoals": 313,
+  "clubApps": 763,
+  "caps": 120,
+  "intlGoals": 53
+ },
+ "zlatan": {
+  "title": "Zlatan_Ibrahimović",
+  "description": "Swedish footballer (born 1981)",
+  "photo": true,
+  "clubGoals": 511,
+  "clubApps": 866,
+  "caps": 122,
+  "intlGoals": 62
+ },
+ "ramos": {
+  "title": "Sergio_Ramos",
+  "description": "Spanish footballer (born 1986)",
+  "photo": true,
+  "clubGoals": 127,
+  "clubApps": 876,
+  "caps": 180,
+  "intlGoals": 23
+ },
+ "vandijk": {
+  "title": "Virgil_van_Dijk",
+  "description": "Dutch footballer (born 1991)",
+  "photo": true,
+  "clubGoals": 65,
+  "clubApps": 655,
+  "caps": 100,
+  "intlGoals": 14
+ },
+ "debruyne": {
+  "title": "Kevin_De_Bruyne",
+  "description": "Belgian footballer (born 1991)",
+  "photo": true,
+  "clubGoals": 164,
+  "clubApps": 689,
+  "caps": 129,
+  "intlGoals": 41
+ },
+ "neuer": {
+  "title": "Manuel_Neuer",
+  "description": "German footballer (born 1986)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 836,
+  "caps": 128,
+  "intlGoals": 0
+ },
+ "robben": {
+  "title": "Arjen_Robben",
+  "description": "Dutch association footballer (born 1984)",
+  "photo": true,
+  "clubGoals": 209,
+  "clubApps": 614,
+  "caps": 96,
+  "intlGoals": 37
+ },
+ "ribery": {
+  "title": "Franck_Ribéry",
+  "description": "French footballer (born 1983)",
+  "photo": true,
+  "clubGoals": 161,
+  "clubApps": 715,
+  "caps": 81,
+  "intlGoals": 16
+ },
+ "sneijder": {
+  "title": "Wesley_Sneijder",
+  "description": "Dutch footballer (born 1984)",
+  "photo": true,
+  "clubGoals": 156,
+  "clubApps": 575,
+  "caps": 134,
+  "intlGoals": 31
+ },
+ "drogba": {
+  "title": "Didier_Drogba",
+  "description": "Ivorian footballer (born 1978)",
+  "photo": true,
+  "clubGoals": 303,
+  "clubApps": 689,
+  "caps": 105,
+  "intlGoals": 65
+ },
+ "etoo": {
+  "title": "Samuel_Eto'o",
+  "description": "Cameroonian footballer (born 1981)",
+  "photo": true,
+  "clubGoals": 371,
+  "clubApps": 764,
+  "caps": 118,
+  "intlGoals": 56
+ },
+ "rcarlos": {
+  "title": "Roberto_Carlos",
+  "description": "Brazilian footballer (born 1973)",
+  "photo": true,
+  "clubGoals": 117,
+  "clubApps": 985,
+  "caps": 125,
+  "intlGoals": 10
+ },
+ "cafu": {
+  "title": "Cafu",
+  "description": "Brazilian football player (born 1970)",
+  "photo": true,
+  "clubGoals": 54,
+  "clubApps": 724,
+  "caps": 142,
+  "intlGoals": 5
+ },
+ "bellingham": {
+  "title": "Jude_Bellingham",
+  "description": "English footballer (born 2003)",
+  "photo": true,
+  "clubGoals": 81,
+  "clubApps": 336,
+  "caps": 62,
+  "intlGoals": 14
+ },
+ "vinicius": {
+  "title": "Vinícius_Júnior",
+  "description": "Brazilian footballer (born 2000)",
+  "photo": true,
+  "clubGoals": 149,
+  "clubApps": 467,
+  "caps": 59,
+  "intlGoals": 19
+ },
+ "yamal": {
+  "title": "Lamine_Yamal",
+  "description": "Spanish footballer (born 2007)",
+  "photo": true,
+  "clubGoals": 64,
+  "clubApps": 173,
+  "caps": 38,
+  "intlGoals": 11
+ },
+ "bergkamp": {
+  "title": "Dennis_Bergkamp",
+  "description": "Dutch football coach and player (born 1969)",
+  "photo": true,
+  "clubGoals": 264,
+  "clubApps": 736,
+  "caps": 79,
+  "intlGoals": 37
+ },
+ "casillas": {
+  "title": "Iker_Casillas",
+  "description": "Spanish footballer (born 1981)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 918,
+  "caps": 167,
+  "intlGoals": 0
+ },
+ "puyol": {
+  "title": "Carles_Puyol",
+  "description": "Spanish footballer (born 1978)",
+  "photo": true,
+  "clubGoals": 24,
+  "clubApps": 683,
+  "caps": 100,
+  "intlGoals": 3
+ },
+ "lahm": {
+  "title": "Philipp_Lahm",
+  "description": "German footballer (born 1983)",
+  "photo": true,
+  "clubGoals": 22,
+  "clubApps": 652,
+  "caps": 113,
+  "intlGoals": 5
+ },
+ "schmeichel": {
+  "title": "Peter_Schmeichel",
+  "description": "Danish footballer (born 1963)",
+  "photo": true,
+  "clubGoals": 10,
+  "clubApps": 748,
+  "caps": 129,
+  "intlGoals": 1
+ },
+ "cech": {
+  "title": "Petr_Čech",
+  "description": "Czech footballer and ice hockey player (born 1982)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 781,
+  "caps": 124,
+  "intlGoals": 0
+ },
+ "vandersar": {
+  "title": "Edwin_van_der_Sar",
+  "description": "Dutch footballer (born 1970)",
+  "photo": true,
+  "clubGoals": 1,
+  "clubApps": 821,
+  "caps": 130,
+  "intlGoals": 0
+ },
+ "alisson": {
+  "title": "Alisson_Becker",
+  "description": "Brazilian footballer (born 1992)",
+  "photo": true,
+  "clubGoals": 1,
+  "clubApps": 517,
+  "caps": 83,
+  "intlGoals": 0
+ },
+ "courtois": {
+  "title": "Thibaut_Courtois",
+  "description": "Belgian footballer (born 1992)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 709,
+  "caps": 115,
+  "intlGoals": 0
+ },
+ "kahn": {
+  "title": "Oliver_Kahn",
+  "description": "German footballer (born 1969)",
+  "photo": true,
+  "clubGoals": 0,
+  "clubApps": 780,
+  "caps": 86,
+  "intlGoals": 0
+ },
+ "nesta": {
+  "title": "Alessandro_Nesta",
+  "description": "Italian footballer and coach (born 1976)",
+  "photo": true,
+  "clubGoals": 13,
+  "clubApps": 624,
+  "caps": 78,
+  "intlGoals": 0
+ },
+ "tsilva": {
+  "title": "Thiago_Silva",
+  "description": "Brazilian footballer (born 1984)",
+  "photo": true,
+  "clubGoals": 56,
+  "clubApps": 903,
+  "caps": 113,
+  "intlGoals": 7
+ },
+ "ferdinand": {
+  "title": "Rio_Ferdinand",
+  "description": "English former footballer and pundit (born 1978)",
+  "photo": true,
+  "clubGoals": 13,
+  "clubApps": 709,
+  "caps": 81,
+  "intlGoals": 3
+ },
+ "terry": {
+  "title": "John_Terry",
+  "description": "English footballer (born 1980)",
+  "photo": true,
+  "clubGoals": 68,
+  "clubApps": 759,
+  "caps": 78,
+  "intlGoals": 6
+ },
+ "pique": {
+  "title": "Gerard_Piqué",
+  "description": "Spanish footballer (born 1987)",
+  "photo": true,
+  "clubGoals": 57,
+  "clubApps": 667,
+  "caps": 102,
+  "intlGoals": 5
+ },
+ "kompany": {
+  "title": "Vincent_Kompany",
+  "description": "Belgian football manager and player (born 1986)",
+  "photo": true,
+  "clubGoals": 31,
+  "clubApps": 532,
+  "caps": 89,
+  "intlGoals": 4
+ },
+ "ruben": {
+  "title": "Rúben_Dias",
+  "description": "Portuguese footballer (born 1997)",
+  "photo": true,
+  "clubGoals": 18,
+  "clubApps": 454,
+  "caps": 85,
+  "intlGoals": 3
+ },
+ "baresi": {
+  "title": "Franco_Baresi",
+  "description": "Italian footballer (1960–2026)",
+  "photo": true,
+  "clubGoals": 33,
+  "clubApps": 719,
+  "caps": 81,
+  "intlGoals": 1
+ },
+ "vidic": {
+  "title": "Nemanja_Vidić",
+  "description": "Serbian footballer (born 1981)",
+  "photo": true,
+  "clubGoals": 48,
+  "clubApps": 491,
+  "caps": 56,
+  "intlGoals": 2
+ },
+ "marcelo": {
+  "title": "Marcelo_(footballer,_born_1988)",
+  "description": "Brazilian footballer (born 1988)",
+  "photo": true,
+  "clubGoals": 52,
+  "clubApps": 663,
+  "caps": 58,
+  "intlGoals": 6
+ },
+ "dalves": {
+  "title": "Dani_Alves",
+  "description": "Brazilian footballer (born 1983)",
+  "photo": true,
+  "clubGoals": 67,
+  "clubApps": 909,
+  "caps": 126,
+  "intlGoals": 8
+ },
+ "acole": {
+  "title": "Ashley_Cole",
+  "description": "English footballer (born 1980)",
+  "photo": true,
+  "clubGoals": 21,
+  "clubApps": 702,
+  "caps": 107,
+  "intlGoals": 0
+ },
+ "taa": {
+  "title": "Trent_Alexander-Arnold",
+  "description": "English footballer (born 1998)",
+  "photo": true,
+  "clubGoals": 23,
+  "clubApps": 398,
+  "caps": 37,
+  "intlGoals": 4
+ },
+ "hakimi": {
+  "title": "Achraf_Hakimi",
+  "description": "Professional footballer (born 1998)",
+  "photo": true,
+  "clubGoals": 53,
+  "clubApps": 387,
+  "caps": 105,
+  "intlGoals": 14
+ },
+ "zanetti": {
+  "title": "Javier_Zanetti",
+  "description": "Argentine footballer (born 1973)",
+  "photo": true,
+  "clubGoals": 26,
+  "clubApps": 957,
+  "caps": 145,
+  "intlGoals": 5
+ },
+ "kroos": {
+  "title": "Toni_Kroos",
+  "description": "German footballer (born 1990)",
+  "photo": true,
+  "clubGoals": 67,
+  "clubApps": 731,
+  "caps": 114,
+  "intlGoals": 17
+ },
+ "busquets": {
+  "title": "Sergio_Busquets",
+  "description": "Spanish footballer (born 1988)",
+  "photo": true,
+  "clubGoals": 21,
+  "clubApps": 863,
+  "caps": 143,
+  "intlGoals": 2
+ },
+ "kante": {
+  "title": "N'Golo_Kanté",
+  "description": "French footballer (born 1991)",
+  "photo": true,
+  "clubGoals": 36,
+  "clubApps": 578,
+  "caps": 69,
+  "intlGoals": 2
+ },
+ "pogba": {
+  "title": "Paul_Pogba",
+  "description": "French footballer (born 1993)",
+  "photo": true,
+  "clubGoals": 73,
+  "clubApps": 429,
+  "caps": 91,
+  "intlGoals": 11
+ },
+ "schweinsteiger": {
+  "title": "Bastian_Schweinsteiger",
+  "description": "German footballer (born 1984)",
+  "photo": true,
+  "clubGoals": 80,
+  "clubApps": 663,
+  "caps": 121,
+  "intlGoals": 24
+ },
+ "scholes": {
+  "title": "Paul_Scholes",
+  "description": "English footballer (born 1974)",
+  "photo": true,
+  "clubGoals": 155,
+  "clubApps": 721,
+  "caps": 66,
+  "intlGoals": 14
+ },
+ "keane": {
+  "title": "Roy_Keane",
+  "description": "Irish footballer (born 1971)",
+  "photo": true,
+  "clubGoals": 87,
+  "clubApps": 676,
+  "caps": 67,
+  "intlGoals": 9
+ },
+ "vieira": {
+  "title": "Patrick_Vieira",
+  "description": "French football player and manager (born 1976)",
+  "photo": true,
+  "clubGoals": 57,
+  "clubApps": 650,
+  "caps": 107,
+  "intlGoals": 6
+ },
+ "makelele": {
+  "title": "Claude_Makélélé",
+  "description": "French footballer and manager (born 1973)",
+  "photo": true,
+  "clubGoals": 25,
+  "clubApps": 809,
+  "caps": 71,
+  "intlGoals": 0
+ },
+ "seedorf": {
+  "title": "Clarence_Seedorf",
+  "description": "Dutch footballer (born 1976)",
+  "photo": true,
+  "clubGoals": 135,
+  "clubApps": 890,
+  "caps": 87,
+  "intlGoals": 11
+ },
+ "totti": {
+  "title": "Francesco_Totti",
+  "description": "Italian footballer (born 1976)",
+  "photo": true,
+  "clubGoals": 307,
+  "clubApps": 786,
+  "caps": 58,
+  "intlGoals": 9
+ },
+ "delpiero": {
+  "title": "Alessandro_Del_Piero",
+  "description": "Italian footballer (born 1974)",
+  "photo": true,
+  "clubGoals": 316,
+  "clubApps": 777,
+  "caps": 91,
+  "intlGoals": 27
+ },
+ "hazard": {
+  "title": "Eden_Hazard",
+  "description": "Belgian footballer (born 1991)",
+  "photo": true,
+  "clubGoals": 168,
+  "clubApps": 635,
+  "caps": 126,
+  "intlGoals": 33
+ },
+ "bale": {
+  "title": "Gareth_Bale",
+  "description": "Welsh footballer (born 1989)",
+  "photo": true,
+  "clubGoals": 185,
+  "clubApps": 553,
+  "caps": 111,
+  "intlGoals": 41
+ },
+ "ozil": {
+  "title": "Mesut_Özil",
+  "description": "German footballer (born 1988)",
+  "photo": true,
+  "clubGoals": 98,
+  "clubApps": 605,
+  "caps": 92,
+  "intlGoals": 23
+ },
+ "beckham": {
+  "title": "David_Beckham",
+  "description": "English footballer (born 1975)",
+  "photo": true,
+  "clubGoals": 129,
+  "clubApps": 729,
+  "caps": 115,
+  "intlGoals": 17
+ },
+ "giggs": {
+  "title": "Ryan_Giggs",
+  "description": "Welsh footballer (born 1973)",
+  "photo": true,
+  "clubGoals": 168,
+  "clubApps": 963,
+  "caps": 64,
+  "intlGoals": 12
+ },
+ "son": {
+  "title": "Son_Heung-min",
+  "description": "South Korean footballer (born 1992)",
+  "photo": true,
+  "clubGoals": 246,
+  "clubApps": 683,
+  "caps": 153,
+  "intlGoals": 59
+ },
+ "maradona": {
+  "title": "Diego_Maradona",
+  "description": "Argentine football player and manager (1960–2020)",
+  "photo": true,
+  "clubGoals": 311,
+  "clubApps": 589,
+  "caps": 91,
+  "intlGoals": 34
+ },
+ "pele": {
+  "title": "Pelé",
+  "description": "Brazilian footballer (1940–2022)",
+  "photo": true,
+  "clubGoals": 66,
+  "clubApps": 107,
+  "caps": 92,
+  "intlGoals": 77
+ },
+ "aguero": {
+  "title": "Sergio_Agüero",
+  "description": "Argentine footballer (born 1988)",
+  "photo": true,
+  "clubGoals": 385,
+  "clubApps": 685,
+  "caps": 101,
+  "intlGoals": 41
+ },
+ "lsuarez": {
+  "title": "Luis_Suárez_(Uruguayan_footballer)",
+  "description": "Uruguayan footballer (born 1987)",
+  "photo": true,
+  "clubGoals": 548,
+  "clubApps": 921,
+  "caps": 143,
+  "intlGoals": 69
+ },
+ "griezmann": {
+  "title": "Antoine_Griezmann",
+  "description": "French footballer (born 1991)",
+  "photo": true,
+  "clubGoals": 314,
+  "clubApps": 828,
+  "caps": 137,
+  "intlGoals": 44
+ },
+ "tmuller": {
+  "title": "Thomas_Müller",
+  "description": "German footballer (born 1989)",
+  "photo": true,
+  "clubGoals": 285,
+  "clubApps": 841,
+  "caps": 131,
+  "intlGoals": 45
+ },
+ "vanpersie": {
+  "title": "Robin_van_Persie",
+  "description": "Dutch football player and coach (born 1983)",
+  "photo": true,
+  "clubGoals": 272,
+  "clubApps": 593,
+  "caps": 102,
+  "intlGoals": 50
+ },
+ "batistuta": {
+  "title": "Gabriel_Batistuta",
+  "description": "Argentine footballer (born 1969)",
+  "photo": true,
+  "clubGoals": 299,
+  "clubApps": 551,
+  "caps": 78,
+  "intlGoals": 56
+ },
+ "romario": {
+  "title": "Romário",
+  "description": "Brazilian politician and footballer (born 1966)",
+  "photo": true,
+  "clubGoals": 690,
+  "clubApps": 893,
+  "caps": 70,
+  "intlGoals": 55
+ },
+ "puskas": {
+  "title": "Ferenc_Puskás",
+  "description": "Hungarian footballer (1927–2006)",
+  "photo": true,
+  "clubGoals": 670,
+  "clubApps": 659,
+  "caps": 89,
+  "intlGoals": 84
+ },
+ "cantona": {
+  "title": "Eric_Cantona",
+  "description": "French actor and footballer (born 1966)",
+  "photo": true,
+  "clubGoals": 165,
+  "clubApps": 439,
+  "caps": 45,
+  "intlGoals": 20
+ },
+ "shearer": {
+  "title": "Alan_Shearer",
+  "description": "English former footballer and pundit (born 1970)",
+  "photo": true,
+  "clubGoals": 379,
+  "clubApps": 734,
+  "caps": 63,
+  "intlGoals": 30
+ },
+ "vannistelrooy": {
+  "title": "Ruud_van_Nistelrooy",
+  "description": "Dutch professional footballer and manager",
+  "photo": true,
+  "clubGoals": 349,
+  "clubApps": 592,
+  "caps": 70,
+  "intlGoals": 35
+ },
+ "torres": {
+  "title": "Fernando_Torres",
+  "description": "Spanish football manager and player (born 1984)",
+  "photo": true,
+  "clubGoals": 263,
+  "clubApps": 768,
+  "caps": 110,
+  "intlGoals": 38
+ },
+ "cavani": {
+  "title": "Edinson_Cavani",
+  "description": "Uruguayan footballer (born 1987)",
+  "photo": true,
+  "clubGoals": 400,
+  "clubApps": 739,
+  "caps": 136,
+  "intlGoals": 58
+ },
+ "lukaku": {
+  "title": "Romelu_Lukaku",
+  "description": "Belgian footballer (born 1993)",
+  "photo": true,
+  "clubGoals": 316,
+  "clubApps": 701,
+  "caps": 135,
+  "intlGoals": 94
+ },
+ "hulk": {
+  "title": "Hulk_(footballer)",
+  "description": "Brazilian footballer (born 1986)",
+  "photo": true,
+  "clubGoals": 452,
+  "clubApps": 911,
+  "caps": 49,
+  "intlGoals": 11
+ }
+}
