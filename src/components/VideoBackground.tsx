@@ -42,7 +42,7 @@ export function VideoBackground() {
         disablePictureInPicture
         onCanPlay={() => setReady(true)}
         data-ready={ready ? "1" : undefined}
-        className="bg-video size-full scale-110 object-cover blur-[2px]"
+        className="bg-video size-full scale-110 object-cover blur-[2px] md:scale-100 md:object-contain md:[mask-image:radial-gradient(closest-side,black_50%,transparent_96%)]"
       />
       {/* A gradient so the header and the bottom buttons sit on calmer ground. */}
       <div className="absolute inset-0 bg-[linear-gradient(to_bottom,var(--bg)_0%,transparent_22%,transparent_70%,var(--bg)_100%)] opacity-80" />
